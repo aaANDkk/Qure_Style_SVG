@@ -31,4 +31,5 @@
 !/docs/assets/*-preview.svg
 /Other/*
 !/Other/Qure-Style-SVG.json
+!/Other/图标绘画规则.md
 __pycache__/
