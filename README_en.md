@@ -2,7 +2,7 @@
 
 [English](README_en.md) · [简体中文](README.md)
 
-A Qure-style SVG icon pack containing **2,490 SVGs**: **2,219 common icons** and **271 regional & organization flags**, standardized to a **144 × 144** canvas. All flag SVGs feature **continuous Bézier curvature rounded corners**. Pull requests (**PRs**) following the icon design specifications are welcome to add missing icons.
+A Qure-style SVG icon pack containing **2,761 SVGs**: **2,219 common icons**, **271 rectangular flags**, and **271 circular flags**, standardized to a **144 × 144** canvas. All rectangular flag SVGs feature **continuous Bézier curvature rounded corners**. Pull requests (**PRs**) following the icon design specifications are welcome to add missing icons.
 
 **[Open the Icon Preview Site →](https://aaandkk.github.io/qure/)**
 
@@ -14,7 +14,7 @@ Search, preview, download, and copy icon links on the preview site.
 
 <img src="https://avatars.githubusercontent.com/u/149130188?v=4" width="60" height="60" alt="aaANDkk's GitHub Avatar" style="border-radius: 80%;">
 
-**Qure-Style-SVG** · 2,490 icons · Author: [aaANDkk](https://github.com/aaANDkk)
+**Qure-Style-SVG** · 2,761 icons · Author: [aaANDkk](https://github.com/aaANDkk)
 
 Copy the subscription link below and add it to apps or tools that support JSON icon collections and SVG vector images:
 
@@ -35,11 +35,17 @@ Network utilities, system tools, AI, streaming, social platforms, and everyday s
 
 [![60 selected Qure-style common SVG icons](docs/assets/common-preview.svg)](https://aaandkk.github.io/qure/)
 
-### Regional Flags · 30 Selected Flags
+### Rectangular Flags · 30 Selected Flags
 
-A preview of commonly used regions. Browse the full collection on the [preview site](https://aaandkk.github.io/qure/).
+A preview of commonly used rectangular flags. Browse the full collection on the [preview site](https://aaandkk.github.io/qure/).
 
-[![30 selected Qure-style flag SVG icons](docs/assets/flags-preview.svg)](https://aaandkk.github.io/qure/)
+[![30 selected Qure-style rectangular flag SVG icons](docs/assets/flags-preview.svg)](https://aaandkk.github.io/qure/)
+
+### Circular Flags · 30 Selected Flags
+
+A preview of commonly used circular flags. Browse the full collection on the [preview site](https://aaandkk.github.io/qure/).
+
+[![30 selected Qure-style circular flag SVG icons](docs/assets/circle-flags-preview.svg)](https://aaandkk.github.io/qure/)
 
 ---
 
@@ -52,9 +58,14 @@ Find an icon on the [preview site](https://aaandkk.github.io/qure/) and copy its
   https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ChatGPT.svg
   ```
 
-- **Flag Icon Example**:
+- **Rectangular Flag Example**:
   ```text
   https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Japan.svg
+  ```
+
+- **Circular Flag Example**:
+  ```text
+  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Japan.svg
   ```
 
 ---
@@ -64,7 +75,7 @@ Find an icon on the [preview site](https://aaandkk.github.io/qure/) and copy its
 | Directory / File | Description |
 | :--- | :--- |
 | [`icon/svg/common/`](icon/svg/common/) | Common SVG source files |
-| [`icon/svg/flag/`](icon/svg/flag/) | Regional & organization flag SVG source files |
+| [`icon/svg/flag/`](icon/svg/flag/) | Regional & organization flag SVG source files (rectangular & `Circle_` circular variants) |
 | [`docs/assets/`](docs/assets/) | Selected SVG preview images |
 | [`Other/Qure-Style-SVG.json`](Other/Qure-Style-SVG.json) | Icon pack manifest |
 | [`licenses/`](licenses/) | Third-party license texts |

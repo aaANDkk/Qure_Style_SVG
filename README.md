@@ -2,7 +2,7 @@
 
 [English](README_en.md) · [简体中文](README.md)
 
-Qure 风格的 SVG 图标集，包含 **2490 个 SVG**：**2219 个通用图标**、**271 个地区与组织旗帜**，统一为 **144 × 144** 画布，其中旗帜 SVG 均采用**贝塞尔丝滑曲率绘制圆角**。可按 icon 设计规范提交 **PR** 补全缺失图标。
+Qure 风格的 SVG 图标集，包含 **2761 个 SVG**：**2219 个通用图标**、**271 个矩形旗帜**、**271 个圆形旗帜**，统一为 **144 × 144** 画布，其中矩形旗帜均采用**贝塞尔丝滑曲率绘制圆角**。可按 icon 设计规范提交 **PR** 补全缺失图标。
 
 **[前往图标预览站 →](https://aaandkk.github.io/qure/)**
 
@@ -14,7 +14,7 @@ Qure 风格的 SVG 图标集，包含 **2490 个 SVG**：**2219 个通用图标*
 
 <img src="https://avatars.githubusercontent.com/u/149130188?v=4" width="60" height="60" alt="aaANDkk 的 GitHub 头像" style="border-radius: 80%;">
 
-**Qure-Style-SVG** · 2490 个图标 · 作者：[aaANDkk](https://github.com/aaANDkk)
+**Qure-Style-SVG** · 2761 个图标 · 作者：[aaANDkk](https://github.com/aaANDkk)
 
 复制下方订阅链接，添加到支持 JSON 图标集与 SVG 矢量格式的应用或工具中：
 
@@ -35,11 +35,17 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 
 [![60 个精选 Qure 风格通用 SVG 图标](docs/assets/common-preview.svg)](https://aaandkk.github.io/qure/)
 
-### 地区旗帜 · 精选 30 个
+### 矩形旗帜 · 精选 30 个
 
-常用地区的旗帜预览。完整图标请前往[图标预览站](https://aaandkk.github.io/qure/)查看。
+常用地区的矩形旗帜预览。完整图标请前往[图标预览站](https://aaandkk.github.io/qure/)查看。
 
-[![30 个精选 Qure 风格旗帜 SVG 图标](docs/assets/flags-preview.svg)](https://aaandkk.github.io/qure/)
+[![30 个精选 Qure 风格矩形旗帜 SVG 图标](docs/assets/flags-preview.svg)](https://aaandkk.github.io/qure/)
+
+### 圆形旗帜 · 精选 30 个
+
+常用地区的圆形旗帜预览。完整图标请前往[图标预览站](https://aaandkk.github.io/qure/)查看。
+
+[![30 个精选 Qure 风格圆形旗帜 SVG 图标](docs/assets/circle-flags-preview.svg)](https://aaandkk.github.io/qure/)
 
 ---
 
@@ -52,9 +58,14 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
   https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ChatGPT.svg
   ```
 
-- **旗帜图标示例**：
+- **矩形旗帜示例**：
   ```text
   https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Japan.svg
+  ```
+
+- **圆形旗帜示例**：
+  ```text
+  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Japan.svg
   ```
 
 ---
@@ -64,7 +75,7 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 | 目录 / 文件 | 说明 |
 | :--- | :--- |
 | [`icon/svg/common/`](icon/svg/common/) | 通用 SVG 图标源文件 |
-| [`icon/svg/flag/`](icon/svg/flag/) | 地区与组织旗帜 SVG 源文件 |
+| [`icon/svg/flag/`](icon/svg/flag/) | 地区与组织旗帜 SVG 源文件（含矩形与 `Circle_` 圆形版） |
 | [`docs/assets/`](docs/assets/) | 精选 SVG 预览图 |
 | [`Other/Qure-Style-SVG.json`](Other/Qure-Style-SVG.json) | 图标包清单 |
 | [`licenses/`](licenses/) | 第三方许可文本 |
