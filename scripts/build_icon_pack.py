@@ -18,7 +18,11 @@ def build_pack():
     )
     all_flag_files = list((ROOT / "icon" / "svg" / "flag").glob("*.svg"))
     rect_flag_files = sorted(
-        (p for p in all_flag_files if not p.name.startswith("Circle_")),
+        (p for p in all_flag_files if not p.name.startswith(("Circle_", "Square_"))),
+        key=lambda p: (p.name.casefold(), p.name),
+    )
+    square_flag_files = sorted(
+        (p for p in all_flag_files if p.name.startswith("Square_")),
         key=lambda p: (p.name.casefold(), p.name),
     )
     circle_flag_files = sorted(
@@ -28,6 +32,7 @@ def build_pack():
     for label, files in (
         ("common", common_files),
         ("flag", rect_flag_files),
+        ("square flag", square_flag_files),
         ("circle flag", circle_flag_files),
     ):
         if not files:
@@ -43,7 +48,7 @@ def build_pack():
     return {
         "name": "Qure-Style-SVG",
         "icon": "https://avatars.githubusercontent.com/u/149130188?v=4",
-        "description": "Qure 风格 SVG 图标集，包含通用图标、矩形旗帜与圆形旗帜。作者：aaANDkk。",
+        "description": "Qure 风格 SVG 图标集，包含通用图标、矩形旗帜、方形旗帜与圆形旗帜。作者：aaANDkk。",
         "icons": icons,
     }
 
