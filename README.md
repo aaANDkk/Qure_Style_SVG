@@ -2,7 +2,7 @@
 
 [English](README_en.md) · [简体中文](README.md)
 
-Qure 风格的 SVG 图标集，包含 **2761 个 SVG**：**2219 个通用图标**、**271 个矩形旗帜**、**271 个圆形旗帜**，统一为 **144 × 144** 画布，其中矩形旗帜均采用**贝塞尔丝滑曲率绘制圆角**。可按 icon 设计规范提交 **PR** 补全缺失图标。
+Qure 风格的 SVG 图标集，包含 **2761 个 SVG**：**2219 个通用图标**、**271 个矩形旗帜**、**271 个圆形旗帜**，统一为 **144 × 144** 画布。**所有 icon 的圆角均严格采用 iOS 连续曲率（Bézier 丝滑曲率，`smoothing = 60%`）绘制，严禁使用普通 `<rect rx>` 或机械纯圆弧圆角**。欢迎遵循 [图标绘画规则](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) 提交 **PR** 补全或优化图标。
 
 **[前往图标预览站 →](https://aaandkk.github.io/qure/)**
 
@@ -78,7 +78,18 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 | [`icon/svg/flag/`](icon/svg/flag/) | 地区与组织旗帜 SVG 源文件（含矩形与 `Circle_` 圆形版） |
 | [`docs/assets/`](docs/assets/) | 精选 SVG 预览图 |
 | [`Other/Qure-Style-SVG.json`](Other/Qure-Style-SVG.json) | 图标包清单 |
+| [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) | 图标设计规范、连续曲率圆角铁律与 SVG 红线 |
 | [`licenses/`](licenses/) | 第三方许可文本 |
+
+---
+
+## 📐 设计铁律（贡献 / PR 必读）
+
+1. **全库完美 iOS 连续曲率圆角（强制铁律）**：本仓库内**所有包含圆角几何的 icon**（不限矩形底板、卡片、房屋、窗格、图形折角等）均必须采用 **iOS 连续曲率圆角（G2 零曲率平滑切入，`smoothing = 60%`，`c ... a ... c` 结构）**，**严禁**使用普通 `<rect rx="..." ry="..." />`（胶囊/正圆除外）、纯圆弧 `A` 机械倒角或普通单段 `C`/`Q` 圆形贝塞尔圆角。
+2. **统一画布与安全边距**：所有 SVG 统一 `viewBox="0 0 144 144" width="144" height="144"`，四周保留 `2px` 安全边距，主体视觉重量居中。
+3. **纯矢量跨端零锯齿**：严禁使用 `<mask>`、`<filter>`、`<style>`、`mix-blend-mode`、`<image>`、`<text>` 等在 Flutter（`flutter_svg` / `vector_graphics`）等引擎中会引发锯齿、发虚或失效的写法。
+
+完整参数、色板与公式详见 [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md)。
 
 > [!TIP]
 > 所有图标源文件均为 SVG 格式，完整图标库请前往[图标预览站](https://aaandkk.github.io/qure/)查看。

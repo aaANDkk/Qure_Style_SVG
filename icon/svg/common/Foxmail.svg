@@ -2,6 +2,9 @@
   <title>Foxmail</title>
   <desc>Qure-style Foxmail icon with floating sky-blue gradient envelope and crisp white fold.</desc>
   <defs>
+    <clipPath id="fm-env-clip" clipPathUnits="userSpaceOnUse">
+      <path d="M 100.8 24 c 12.32116 0 18.48173 0 23.18779 2.39786 a 22 22 0 0 1 9.61435 9.61435 c 2.39786 4.70606 2.39786 10.86664 2.39786 23.18779 L 136 84.8 c 0 12.32116 0 18.48173 -2.39786 23.18779 a 22 22 0 0 1 -9.61435 9.61435 c -4.70606 2.39786 -10.86664 2.39786 -23.18779 2.39786 L 43.2 120 c -12.32116 0 -18.48173 0 -23.18779 -2.39786 a 22 22 0 0 1 -9.61435 -9.61435 c -2.39786 -4.70606 -2.39786 -10.86664 -2.39786 -23.18779 L 8 59.2 c 0 -12.32116 0 -18.48173 2.39786 -23.18779 a 22 22 0 0 1 9.61435 -9.61435 c 4.70606 -2.39786 10.86664 -2.39786 23.18779 -2.39786 Z" />
+    </clipPath>
     <linearGradient id="fm-blue" gradientUnits="userSpaceOnUse" x1="72" y1="22" x2="72" y2="122">
       <stop offset="0.0" stop-color="#4AB8FF"/>
       <stop offset="0.5" stop-color="#1884FF"/>
@@ -12,7 +15,11 @@
       <stop offset="1.0" stop-color="#D2EBFF"/>
     </linearGradient>
   </defs>
-  <rect x="8" y="24" width="128" height="96" rx="22" fill="url(#fm-blue)"/>
-  <path d="M 16,32 L 72,77 L 128,32 C 124,26 118,24 112,24 H 32 C 26,24 20,26 16,32 Z" fill="url(#fm-flap)"/>
-  <path d="M 20,112 L 54,78 M 124,112 L 90,78" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="5.5" stroke-linecap="round"/>
+  <g clip-path="url(#fm-env-clip)">
+    <g opacity="0.999">
+      <rect x="8" y="24" width="128" height="96" fill="url(#fm-blue)"/>
+      <path d="M 8,25.5 L 72,77 L 136,25.5 V 22 H 8 Z" fill="url(#fm-flap)"/>
+      <path d="M 20,112 L 54,78 M 124,112 L 90,78" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="5.5" stroke-linecap="round"/>
+    </g>
+  </g>
 </g></svg>

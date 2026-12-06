@@ -3,18 +3,18 @@
   <desc>Qure-style HyperCeiler icon with official tilted diamond, sweeping C-arc, and accent dot in unified sakura-rose pink gradient.</desc>
   <defs>
     <linearGradient id="hc-pink" gradientUnits="userSpaceOnUse" x1="120" y1="130" x2="310" y2="300">
-      <stop offset="0.0" stop-color="#FF9AC2"/>
-      <stop offset="0.52" stop-color="#FF5594"/>
-      <stop offset="1.0" stop-color="#DE286E"/>
+      <stop offset="0.0" stop-color="#FF9AC2" />
+      <stop offset="0.52" stop-color="#FF5594" />
+      <stop offset="1.0" stop-color="#DE286E" />
     </linearGradient>
     <linearGradient id="hc-dot" gradientUnits="userSpaceOnUse" x1="254" y1="138" x2="284" y2="168">
-      <stop offset="0.0" stop-color="#FFB2D0"/>
-      <stop offset="1.0" stop-color="#FF5C98"/>
+      <stop offset="0.0" stop-color="#FFB2D0" />
+      <stop offset="1.0" stop-color="#FF5C98" />
     </linearGradient>
   </defs>
   <g transform="scale(0.333333)">
-    <path d="M141.7,165.99L196.19,140.58A23.19,23.19 110,0 1,227 151.79L252.45,206.36A23.19,23.19 110,0 1,241.23 237.18L186.75,262.59A23.19,23.19 110,0 1,155.93 251.37L130.48,196.8A23.19,23.19 110,0 1,141.7 165.99z" fill="url(#hc-pink)"/>
-    <path d="M265.33,191.94a52.8,52.8 0,1 1,-63.62 83.72" fill="none" stroke="url(#hc-pink)" stroke-width="25" stroke-linecap="round"/>
-    <path d="M268.8,152.54m-13.66,0a13.66,13.66 0,1 1,27.32 0a13.66,13.66 0,1 1,-27.32 0" fill="url(#hc-dot)"/>
+    <path d="M 154.30551 160.11175 L 183.58712 146.45703 C 195.35158 140.97098 201.23381 138.22795 206.79614 138.42319 A 23.19 23.19 0 0 1 220.25969 143.3218 C 224.64774 146.74628 227.39101 152.6284 232.87754 164.39264 L 246.56787 193.74751 C 252.05827 205.52005 254.80347 211.40632 254.60884 216.97113 A 23.19 23.19 0 0 1 249.70541 230.44026 C 246.27625 234.82638 240.39006 237.57176 228.61768 243.06251 L 199.36232 256.70749 C 187.58994 262.19824 181.70375 264.94362 176.13887 264.74884 A 23.19 23.19 0 0 1 162.66974 259.84541 C 158.28347 256.41632 155.53827 250.53005 150.04787 238.75751 L 136.35876 209.40527 C 130.8712 197.63882 128.12742 191.75559 128.32517 186.19201 A 23.19 23.19 0 0 1 133.22828 172.72814 C 136.65549 168.34237 142.53883 165.59883 154.30551 160.11175 Z" fill="url(#hc-pink)" />
+    <path d="M265.33,191.94a52.8,52.8 0,1 1,-63.62 83.72" fill="none" stroke="url(#hc-pink)" stroke-width="25" stroke-linecap="round" />
+    <path d="M268.8,152.54m-13.66,0a13.66,13.66 0,1 1,27.32 0a13.66,13.66 0,1 1,-27.32 0" fill="url(#hc-dot)" />
   </g>
 </g></svg>

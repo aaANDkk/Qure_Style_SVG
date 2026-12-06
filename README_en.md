@@ -2,7 +2,7 @@
 
 [English](README_en.md) · [简体中文](README.md)
 
-A Qure-style SVG icon pack containing **2,761 SVGs**: **2,219 common icons**, **271 rectangular flags**, and **271 circular flags**, standardized to a **144 × 144** canvas. All rectangular flag SVGs feature **continuous Bézier curvature rounded corners**. Pull requests (**PRs**) following the icon design specifications are welcome to add missing icons.
+A Qure-style SVG icon pack containing **2,761 SVGs**: **2,219 common icons**, **271 rectangular flags**, and **271 circular flags**, standardized to a **144 × 144** canvas. **All rounded corners across every icon strictly use iOS continuous-curvature squircles (smooth Bézier curvature, `smoothing = 60%`) — plain `<rect rx>` or naive circular-arc corners are strictly forbidden.** Pull requests (**PRs**) following the [Icon Drawing Rules](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) are welcome.
 
 **[Open the Icon Preview Site →](https://aaandkk.github.io/qure/)**
 
@@ -78,7 +78,18 @@ Find an icon on the [preview site](https://aaandkk.github.io/qure/) and copy its
 | [`icon/svg/flag/`](icon/svg/flag/) | Regional & organization flag SVG source files (rectangular & `Circle_` circular variants) |
 | [`docs/assets/`](docs/assets/) | Selected SVG preview images |
 | [`Other/Qure-Style-SVG.json`](Other/Qure-Style-SVG.json) | Icon pack manifest |
+| [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) | Icon design rules, continuous-curvature corner iron rule & SVG red lines |
 | [`licenses/`](licenses/) | Third-party license texts |
+
+---
+
+## 📐 Design Iron Rules (Required for PRs)
+
+1. **Universal iOS Continuous-Curvature Rounded Corners (Iron Rule)**: Every rounded corner across **all icons** in this repository (tiles, cards, houses, frames, polygonal corners, etc.) MUST use **iOS continuous-curvature squircle curves (G2 zero-curvature entry, `smoothing = 60%`, `c ... a ... c` construction)**. Plain `<rect rx="..." ry="..." />` (excluding pure pills/circles), naive circular-arc `A` corner fillets, and single-cubic circular approximations (`k ≈ 0.552`) are strictly forbidden.
+2. **Standard Canvas & Safe Margin**: Every SVG uses `viewBox="0 0 144 144" width="144" height="144"` with a uniform `2px` safe margin and optically centered visual weight.
+3. **Pure Vector, Cross-Engine Anti-Aliasing**: Never use `<mask>`, `<filter>`, `<style>`, `mix-blend-mode`, `<image>`, or `<text>`, ensuring crisp rendering across Flutter (`flutter_svg` / `vector_graphics`) and modern browsers.
+
+See [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) for exact formulas, palettes, and validation checklists.
 
 > [!TIP]
 > All icon source files use SVG. Visit the [preview site](https://aaandkk.github.io/qure/) for the complete collection.

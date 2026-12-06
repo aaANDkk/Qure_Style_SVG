@@ -3,16 +3,16 @@
   <desc>Qure-style BoxProxy icon with official double concentric rounded-square emblem in steel-cobalt and electric blue.</desc>
   <defs>
     <linearGradient id="bp-outer" gradientUnits="userSpaceOnUse" x1="12" y1="12" x2="132" y2="132">
-      <stop offset="0.0" stop-color="#5E7399"/>
-      <stop offset="0.5" stop-color="#33425E"/>
-      <stop offset="1.0" stop-color="#1E283D"/>
+      <stop offset="0.0" stop-color="#5E7399" />
+      <stop offset="0.5" stop-color="#33425E" />
+      <stop offset="1.0" stop-color="#1E283D" />
     </linearGradient>
     <linearGradient id="bp-inner" gradientUnits="userSpaceOnUse" x1="28" y1="28" x2="116" y2="116">
-      <stop offset="0.0" stop-color="#40C4FF"/>
-      <stop offset="0.52" stop-color="#1C82FF"/>
-      <stop offset="1.0" stop-color="#0B52D6"/>
+      <stop offset="0.0" stop-color="#40C4FF" />
+      <stop offset="0.52" stop-color="#1C82FF" />
+      <stop offset="1.0" stop-color="#0B52D6" />
     </linearGradient>
   </defs>
-  <rect x="12" y="12" width="120" height="120" rx="28" fill="none" stroke="url(#bp-outer)" stroke-width="14"/>
-  <rect x="33" y="33" width="78" height="78" rx="16" fill="none" stroke="url(#bp-inner)" stroke-width="12.5"/>
+  <path d="M 87.2 12 c 15.68147 0 23.52221 0 29.51173 3.05182 a 28 28 0 0 1 12.23645 12.23645 c 3.05182 5.98953 3.05182 13.83026 3.05182 29.51173 L 132 87.2 c 0 15.68147 0 23.52221 -3.05182 29.51173 a 28 28 0 0 1 -12.23645 12.23645 c -5.98953 3.05182 -13.83026 3.05182 -29.51173 3.05182 L 56.8 132 c -15.68147 0 -23.52221 0 -29.51173 -3.05182 a 28 28 0 0 1 -12.23645 -12.23645 c -3.05182 -5.98953 -3.05182 -13.83026 -3.05182 -29.51173 L 12 56.8 c 0 -15.68147 0 -23.52221 3.05182 -29.51173 a 28 28 0 0 1 12.23645 -12.23645 c 5.98953 -3.05182 13.83026 -3.05182 29.51173 -3.05182 Z" fill="none" stroke="url(#bp-outer)" stroke-width="14" />
+  <path d="M 85.4 33 c 8.96084 0 13.44126 0 16.86385 1.7439 a 16 16 0 0 1 6.99226 6.99226 c 1.7439 3.42259 1.7439 7.90301 1.7439 16.86385 L 111 85.4 c 0 8.96084 0 13.44126 -1.7439 16.86385 a 16 16 0 0 1 -6.99226 6.99226 c -3.42259 1.7439 -7.90301 1.7439 -16.86385 1.7439 L 58.6 111 c -8.96084 0 -13.44126 0 -16.86385 -1.7439 a 16 16 0 0 1 -6.99226 -6.99226 c -1.7439 -3.42259 -1.7439 -7.90301 -1.7439 -16.86385 L 33 58.6 c 0 -8.96084 0 -13.44126 1.7439 -16.86385 a 16 16 0 0 1 6.99226 -6.99226 c 3.42259 -1.7439 7.90301 -1.7439 16.86385 -1.7439 Z" fill="none" stroke="url(#bp-inner)" stroke-width="12.5" />
 </g></svg>
