@@ -35,11 +35,11 @@ Network utilities, system tools, AI, streaming, social platforms, and everyday s
 
 [![60 selected Qure-style common SVG icons](docs/assets/common-preview.svg)](https://aaandkk.github.io/qure/)
 
-### Regional & Organization Flags · 3-in-1 Preview (Rectangular / Square / Circular · 90 Shown)
+### Regional Flags · 30 Selected Regions
 
-A unified 3-in-1 preview of 30 commonly used regions across Rectangular, Square (iOS 85% squircle), and Circular flag geometries. Browse all 813 flags on the [preview site](https://aaandkk.github.io/qure/).
+A preview of commonly used rectangular, square, and circular flags. Browse the full collection on the [preview site](https://aaandkk.github.io/qure/).
 
-[![3-in-1 preview of 30 selected Qure-style rectangular, square, and circular flag SVG icons](docs/assets/flags-preview.svg)](https://aaandkk.github.io/qure/)
+[![30 selected Qure-style regional flag SVG icons](docs/assets/flags-preview.svg)](https://aaandkk.github.io/qure/)
 
 ---
 

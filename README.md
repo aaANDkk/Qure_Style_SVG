@@ -35,11 +35,11 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 
 [![60 个精选 Qure 风格通用 SVG 图标](docs/assets/common-preview.svg)](https://aaandkk.github.io/qure/)
 
-### 地区与组织旗帜 · 三合一精选（矩形 / 方形 / 圆形 · 共 90 枚）
+### 地区旗帜 · 精选 30 个
 
-常用 30 个地区的矩形、方形（iOS 85% 连续曲率）与圆形旗帜三合一预览。完整 813 枚旗帜请前往[图标预览站](https://aaandkk.github.io/qure/)查看。
+常用地区的矩形、方形与圆形旗帜预览。完整图标请前往[图标预览站](https://aaandkk.github.io/qure/)查看。
 
-[![30 个精选地区矩形、方形与圆形 Qure 风格旗帜 SVG 三合一预览](docs/assets/flags-preview.svg)](https://aaandkk.github.io/qure/)
+[![30 个精选 Qure 风格地区旗帜 SVG 图标](docs/assets/flags-preview.svg)](https://aaandkk.github.io/qure/)
 
 ---
 
