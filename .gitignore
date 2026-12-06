@@ -8,6 +8,7 @@
 !/docs/
 !/Other/
 !/licenses/
+!/scripts/
 
 /icon/*
 !/icon/svg/
@@ -32,4 +33,6 @@
 /Other/*
 !/Other/Qure-Style-SVG.json
 !/Other/图标绘画规则.md
+/scripts/*
+!/scripts/build_icon_pack.py
 __pycache__/

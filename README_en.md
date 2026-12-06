@@ -79,6 +79,7 @@ Find an icon on the [preview site](https://aaandkk.github.io/qure/) and copy its
 | [`docs/assets/`](docs/assets/) | Selected SVG preview images |
 | [`Other/Qure-Style-SVG.json`](Other/Qure-Style-SVG.json) | Icon pack manifest |
 | [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) | Icon design rules, continuous-curvature corner iron rule & SVG red lines |
+| [`scripts/build_icon_pack.py`](scripts/build_icon_pack.py) | Icon pack JSON manifest generator & validator script |
 | [`licenses/`](licenses/) | Third-party license texts |
 
 ---

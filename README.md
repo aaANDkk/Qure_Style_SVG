@@ -79,6 +79,7 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 | [`docs/assets/`](docs/assets/) | 精选 SVG 预览图 |
 | [`Other/Qure-Style-SVG.json`](Other/Qure-Style-SVG.json) | 图标包清单 |
 | [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) | 图标设计规范、连续曲率圆角铁律与 SVG 红线 |
+| [`scripts/build_icon_pack.py`](scripts/build_icon_pack.py) | 图标包 JSON 清单生成与校验脚本 |
 | [`licenses/`](licenses/) | 第三方许可文本 |
 
 ---
