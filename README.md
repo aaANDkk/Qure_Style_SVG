@@ -62,7 +62,7 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 
 1. **全库 G2 连续曲率贝塞尔圆角（强制铁律）**：本仓库内**所有包含圆角几何的 icon**（不限矩形底板、卡片、房屋、窗格、图形折角等）均必须采用 **G2 连续曲率贝塞尔圆角（零曲率平滑切入，`smoothing = 85%`，`c ... a ... c` 结构）**，**严禁**使用普通 `<rect rx="..." ry="..." />`（胶囊/正圆除外）、纯圆弧 `A` 机械倒角或普通单段 `C`/`Q` 圆形近似圆角。
 2. **统一画布与安全边距**：所有 SVG 统一 `viewBox="0 0 144 144" width="144" height="144"`，四周保留 `2px` 安全边距，主体视觉重量居中。
-3. **纯矢量跨端零锯齿**：严禁使用 `<mask>`、`<filter>`、`<style>`、`mix-blend-mode`、`<image>`、`<text>` 等在 Flutter（`flutter_svg` / `vector_graphics`）等引擎中会引发锯齿、发虚或失效的写法。
+3. **纯矢量跨端零锯齿**：严禁使用 `<mask>`、`<filter>`、`<style>`、`<image>`、`<text>` 等在 Flutter（`flutter_svg` / `vector_graphics`）等引擎中会引发锯齿、发虚或失效的写法。
 
 完整参数、色板与公式详见 [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md)。
 

@@ -62,7 +62,7 @@ Please include the icon name and **at least one of the following**:
 
 1. **Universal G2 Continuous-Curvature Bézier Rounded Corners (Iron Rule)**: Every rounded corner across **all icons** in this repository (tiles, cards, houses, frames, polygonal corners, etc.) MUST use **G2 continuous-curvature Bézier curves (zero-curvature smooth entry, `smoothing = 85%`, `c ... a ... c` construction)**. Plain `<rect rx="..." ry="..." />` (excluding pure pills/circles), naive circular-arc `A` corner fillets, and single-cubic circular approximations (`k ≈ 0.552`) are strictly forbidden.
 2. **Standard Canvas & Safe Margin**: Every SVG uses `viewBox="0 0 144 144" width="144" height="144"` with a uniform `2px` safe margin and optically centered visual weight.
-3. **Pure Vector, Cross-Engine Anti-Aliasing**: Never use `<mask>`, `<filter>`, `<style>`, `mix-blend-mode`, `<image>`, or `<text>`, ensuring crisp rendering across Flutter (`flutter_svg` / `vector_graphics`) and modern browsers.
+3. **Pure Vector, Cross-Engine Anti-Aliasing**: Never use `<mask>`, `<filter>`, `<style>`, `<image>`, or `<text>`, ensuring crisp rendering across Flutter (`flutter_svg` / `vector_graphics`) and modern browsers.
 
 See [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) for exact formulas, palettes, and validation checklists.
 
