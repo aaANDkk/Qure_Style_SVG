@@ -76,32 +76,6 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 
 ---
 
-## 🔗 单个图标使用
-
-在[图标预览站](https://aaandkk.github.io/qure/)搜索图标并复制链接，也可直接使用以下原始文件链接（文件名区分大小写）：
-
-- **通用图标示例**：
-  ```text
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ChatGPT.svg
-  ```
-
-- **矩形旗帜示例**：
-  ```text
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Japan.svg
-  ```
-
-- **方形旗帜示例**：
-  ```text
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Japan.svg
-  ```
-
-- **圆形旗帜示例**：
-  ```text
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Japan.svg
-  ```
-
----
-
 ## 📁 目录结构
 
 | 目录 / 文件 | 说明 |
@@ -117,7 +91,7 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 | [`licenses/`](licenses/) | 第三方许可文本 |
 
 > [!TIP]
-> `icon/svg/` 是唯一源文件，`icon/png/` 全部由 SVG 直接栅格化导出（288 × 288），请勿手工编辑 PNG。
+> `icon/svg/` 是唯一源文件，`icon/png/` 全部由 SVG 直接栅格化导出（288 × 288）。
 
 ---
 

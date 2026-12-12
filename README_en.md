@@ -76,32 +76,6 @@ See [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E
 
 ---
 
-## 🔗 Using Individual Icons
-
-Find an icon on the [preview site](https://aaandkk.github.io/qure/) and copy its URL, or use the raw file URLs below (filenames are case-sensitive):
-
-- **Common Icon Example**:
-  ```text
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ChatGPT.svg
-  ```
-
-- **Rectangular Flag Example**:
-  ```text
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Japan.svg
-  ```
-
-- **Square Flag Example**:
-  ```text
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Japan.svg
-  ```
-
-- **Circular Flag Example**:
-  ```text
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Japan.svg
-  ```
-
----
-
 ## 📁 Directory Structure
 
 | Directory / File | Description |
@@ -117,7 +91,7 @@ Find an icon on the [preview site](https://aaandkk.github.io/qure/) and copy its
 | [`licenses/`](licenses/) | Third-party license texts |
 
 > [!TIP]
-> `icon/svg/` is the single source of truth; everything in `icon/png/` is rasterized from it (288 × 288). Do not edit the PNGs by hand.
+> `icon/svg/` is the single source of truth; everything in `icon/png/` is rasterized from it (288 × 288).
 
 ---
 
