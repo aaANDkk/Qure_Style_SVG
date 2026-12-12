@@ -1,4 +1,4 @@
-# Qure-Style-SVG
+﻿# Qure-Style-SVG
 
 [English](README_en.md) · [简体中文](README.md)
 
@@ -72,7 +72,7 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 2. **统一画布与安全边距**：所有 SVG 统一 `viewBox="0 0 144 144" width="144" height="144"`，四周保留 `2px` 安全边距，主体视觉重量居中。
 3. **纯矢量跨端零锯齿**：严禁使用 `<mask>`、`<filter>`、`<style>`、`<image>`、`<text>` 等在 Flutter（`flutter_svg` / `vector_graphics`）等引擎中会引发锯齿、发虚或失效的写法。
 
-完整参数、色板与公式详见 [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md)。
+完整参数、色板与公式详见 [`docs/图标绘画规则.md`](docs/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md)。
 
 ---
 
@@ -86,7 +86,7 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 | [`docs/assets/`](docs/assets/) | 精选 SVG 预览图 |
 | [`Other/Qure-Style-SVG.json`](Other/Qure-Style-SVG.json) | SVG 版图标包清单 |
 | [`Other/Qure-Style-SVG-PNG.json`](Other/Qure-Style-SVG-PNG.json) | PNG 版图标包清单 |
-| [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) | 图标设计规范、连续曲率圆角铁律与 SVG 红线 |
+| [`docs/图标绘画规则.md`](docs/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) | 图标设计规范、连续曲率圆角铁律与 SVG 红线 |
 | [`scripts/build_icon_pack.py`](scripts/build_icon_pack.py) | SVG / PNG 两版清单的生成与校验脚本 |
 | [`licenses/`](licenses/) | 第三方许可文本 |
 

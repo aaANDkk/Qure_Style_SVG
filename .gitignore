@@ -34,6 +34,7 @@
 
 /docs/*
 !/docs/assets/
+!/docs/图标绘画规则.md
 /docs/assets/*
 !/docs/assets/*-overview.svg
 !/docs/assets/*-overview.png
@@ -41,7 +42,6 @@
 /Other/*
 !/Other/Qure-Style-SVG.json
 !/Other/Qure-Style-SVG-PNG.json
-!/Other/图标绘画规则.md
 /scripts/*
 !/scripts/build_icon_pack.py
 __pycache__/
