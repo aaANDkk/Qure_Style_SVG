@@ -2,7 +2,7 @@
 
 [English](README_en.md) · [简体中文](README.md)
 
-A Qure-style SVG icon pack containing **3,036 SVGs**: **2,223 common icons**, **271 rectangular flags**, **271 square flags**, and **271 circular flags**, standardized to a **144 × 144** canvas with G2 continuous-curvature Bézier rounded corners throughout. The same set is also available as **3,036 PNGs at 288 × 288**, rasterized directly from the SVGs.
+A Qure-style SVG icon pack containing **3,038 SVGs**: **2,225 common icons**, **271 rectangular flags**, **271 square flags**, and **271 circular flags**, standardized to a **144 × 144** canvas with G2 continuous-curvature Bézier rounded corners throughout. The same set is also available as **3,038 PNGs at 288 × 288**, rasterized directly from the SVGs.
 
 **[Open the Icon Preview Site →](https://aaandkk.github.io/qure/)**
 
@@ -14,7 +14,7 @@ Search, preview, download, and copy icon links on the preview site.
 
 <img src="https://avatars.githubusercontent.com/u/149130188?v=4" width="60" height="60" alt="aaANDkk's GitHub Avatar" style="border-radius: 80%;">
 
-**Qure-Style-SVG** · 3,036 icons · Author: [aaANDkk](https://github.com/aaANDkk)
+**Qure-Style-SVG** · 3,038 icons · Author: [aaANDkk](https://github.com/aaANDkk)
 
 Copy one of the subscription links below and add it to apps or tools that support JSON icon collections:
 
