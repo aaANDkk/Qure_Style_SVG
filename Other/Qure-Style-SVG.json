@@ -1456,6 +1456,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ChatGPT%282%29.svg"
     },
     {
+      "name": "ChatGPT(3).svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ChatGPT%283%29.svg"
+    },
+    {
       "name": "ChatGPT.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ChatGPT.svg"
     },
@@ -2604,6 +2608,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/EpicGames.svg"
     },
     {
+      "name": "EplayerX.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/EplayerX.svg"
+    },
+    {
       "name": "Erlang.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Erlang.svg"
     },
@@ -2914,6 +2922,10 @@
     {
       "name": "Flatpak.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Flatpak.svg"
+    },
+    {
+      "name": "FlClash(1).svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/FlClash%281%29.svg"
     },
     {
       "name": "FlClash.svg",
@@ -5220,6 +5232,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Murss.svg"
     },
     {
+      "name": "Muse(1).svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Muse%281%29.svg"
+    },
+    {
       "name": "Muse.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Muse.svg"
     },
@@ -5646,6 +5662,10 @@
     {
       "name": "Nyxen.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Nyxen.svg"
+    },
+    {
+      "name": "Obsidian(1).svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Obsidian%281%29.svg"
     },
     {
       "name": "Obsidian.svg",
@@ -8376,6 +8396,14 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Wikipedia.svg"
     },
     {
+      "name": "Winc(1).svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Winc%281%29.svg"
+    },
+    {
+      "name": "Winc.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Winc.svg"
+    },
+    {
       "name": "Windows.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Windows.svg"
     },
@@ -8482,6 +8510,10 @@
     {
       "name": "Xcode.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Xcode.svg"
+    },
+    {
+      "name": "XiangZuoBiJi.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/XiangZuoBiJi.svg"
     },
     {
       "name": "XianLuWanJiaSu.svg",
@@ -8800,6 +8832,18 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Zeekr.svg"
     },
     {
+      "name": "Zen(1).svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Zen%281%29.svg"
+    },
+    {
+      "name": "Zen(2).svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Zen%282%29.svg"
+    },
+    {
+      "name": "Zen.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Zen.svg"
+    },
+    {
       "name": "Zencoder.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Zencoder.svg"
     },
@@ -8810,6 +8854,18 @@
     {
       "name": "ZenMux.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ZenMux.svg"
+    },
+    {
+      "name": "Zephium(1).svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Zephium%281%29.svg"
+    },
+    {
+      "name": "Zephium(2).svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Zephium%282%29.svg"
+    },
+    {
+      "name": "Zephium.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Zephium.svg"
     },
     {
       "name": "ZeroOne.svg",
