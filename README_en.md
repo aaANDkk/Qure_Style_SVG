@@ -33,6 +33,11 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 > [!NOTE]
 > Both manifests contain the same icons in the same order; only the image format differs. The SVG edition requires SVG support, while the PNG edition works in bitmap-only clients.
 
+**ICO edition (Windows common icon pack)**
+
+- [Download `Qure-Style-ICO-common.zip` from Releases](https://github.com/aaANDkk/Qure_Style_SVG/releases/latest/download/Qure-Style-ICO-common.zip) (2,239 common icons, no flags, multi-size `16–256` RGBA, ~64 MB · [all releases](https://github.com/aaANDkk/Qure_Style_SVG/releases))
+- Works for Windows shortcuts/folders, Web/Electron `favicon.ico`, etc.; use `.icns` on macOS and `icon/svg/` or `icon/png/` on Linux.
+
 ---
 
 ## 🎨 Icon Preview

@@ -33,6 +33,11 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 > [!NOTE]
 > 两个清单的图标与顺序完全一致，仅图片格式不同：SVG 版需客户端支持矢量格式，PNG 版可直接用于只认位图的客户端。
 
+**ICO 版（Windows 通用图标包）**
+
+- [前往 Releases 下载 `Qure-Style-ICO-common.zip`](https://github.com/aaANDkk/Qure_Style_SVG/releases/latest/download/Qure-Style-ICO-common.zip)（2239 枚通用图标、不含旗帜，`16–256` 七尺寸 RGBA，约 64 MB · [全部版本](https://github.com/aaANDkk/Qure_Style_SVG/releases)）
+- 适用于 Windows 快捷方式/文件夹、Web/Electron `favicon.ico` 等；macOS 建议转 `.icns`，Linux 直接使用 `icon/svg/` 或 `icon/png/`。
+
 ---
 
 ## 🎨 图标预览
