@@ -28,6 +28,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/7Jia.png"
     },
     {
+      "name": "7Zip.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/7Zip.png"
+    },
+    {
       "name": "98k.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/98k.png"
     },
@@ -46,6 +50,14 @@
     {
       "name": "AbemaTV.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/AbemaTV.png"
+    },
+    {
+      "name": "AbletonLive.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/AbletonLive.png"
+    },
+    {
+      "name": "Access.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Access.png"
     },
     {
       "name": "AccuWeather.png",
@@ -96,6 +108,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Adobe.png"
     },
     {
+      "name": "AdobeAcrobat.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/AdobeAcrobat.png"
+    },
+    {
       "name": "AdobeFirefly.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/AdobeFirefly.png"
     },
@@ -124,12 +140,28 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Affine.png"
     },
     {
+      "name": "Affinity.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Affinity.png"
+    },
+    {
+      "name": "AffinityDesigner.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/AffinityDesigner.png"
+    },
+    {
+      "name": "AffinityPhoto.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/AffinityPhoto.png"
+    },
+    {
       "name": "AfreecaTV.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/AfreecaTV.png"
     },
     {
       "name": "AfricaMap.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/AfricaMap.png"
+    },
+    {
+      "name": "AfterEffects.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/AfterEffects.png"
     },
     {
       "name": "AGA.png",
@@ -380,6 +412,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/AnkerMake.png"
     },
     {
+      "name": "Anki.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Anki.png"
+    },
+    {
       "name": "Ansible.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Ansible.png"
     },
@@ -414,6 +450,10 @@
     {
       "name": "Anycubic.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Anycubic.png"
+    },
+    {
+      "name": "AnyDesk.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/AnyDesk.png"
     },
     {
       "name": "Anyscale.png",
@@ -600,6 +640,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Arbitrum.png"
     },
     {
+      "name": "Arc.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Arc.png"
+    },
+    {
       "name": "Arcee.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Arcee.png"
     },
@@ -638,6 +682,10 @@
     {
       "name": "ArgoCD.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/ArgoCD.png"
+    },
+    {
+      "name": "Aria2.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Aria2.png"
     },
     {
       "name": "Arisaka.png",
@@ -736,6 +784,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/AudioTechnica.png"
     },
     {
+      "name": "Audition.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Audition.png"
+    },
+    {
       "name": "Auth0.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Auth0.png"
     },
@@ -756,12 +808,20 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Auto.png"
     },
     {
+      "name": "AutoCAD.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/AutoCAD.png"
+    },
+    {
       "name": "Autodesk.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Autodesk.png"
     },
     {
       "name": "Autohome.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Autohome.png"
+    },
+    {
+      "name": "AutoHotkey.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/AutoHotkey.png"
     },
     {
       "name": "Automatic.png",
@@ -1308,6 +1368,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/CaiyunWeather.png"
     },
     {
+      "name": "Calculator.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Calculator.png"
+    },
+    {
       "name": "Calibre.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Calibre.png"
     },
@@ -1318,6 +1382,10 @@
     {
       "name": "Canonical.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Canonical.png"
+    },
+    {
+      "name": "Canva.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Canva.png"
     },
     {
       "name": "CanvasLMS.png",
@@ -1370,6 +1438,10 @@
     {
       "name": "CCC.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/CCC.png"
+    },
+    {
+      "name": "CCleaner.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/CCleaner.png"
     },
     {
       "name": "CCTV.png",
@@ -1576,6 +1648,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/CIB.png"
     },
     {
+      "name": "Cinema4D.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Cinema4D.png"
+    },
+    {
       "name": "CircleCI.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/CircleCI.png"
     },
@@ -1648,8 +1724,16 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Cline.png"
     },
     {
+      "name": "CLion.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/CLion.png"
+    },
+    {
       "name": "Clipdrop.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Clipdrop.png"
+    },
+    {
+      "name": "Clock.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Clock.png"
     },
     {
       "name": "Clockify.png",
@@ -1714,6 +1798,10 @@
     {
       "name": "Clubhouse.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Clubhouse.png"
+    },
+    {
+      "name": "CMake.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/CMake.png"
     },
     {
       "name": "CMB.png",
@@ -1856,6 +1944,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/CommandCode.png"
     },
     {
+      "name": "CommandPrompt.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/CommandPrompt.png"
+    },
+    {
       "name": "Commerzbank.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Commerzbank.png"
     },
@@ -1886,6 +1978,10 @@
     {
       "name": "Contentful.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Contentful.png"
+    },
+    {
+      "name": "ControlPanel.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/ControlPanel.png"
     },
     {
       "name": "Coolapk.png",
@@ -2092,6 +2188,14 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Datadog.png"
     },
     {
+      "name": "DataGrip.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/DataGrip.png"
+    },
+    {
+      "name": "DaVinciResolve.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/DaVinciResolve.png"
+    },
+    {
       "name": "DazhongDianping.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/DazhongDianping.png"
     },
@@ -2224,6 +2328,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/DeviantArt.png"
     },
     {
+      "name": "DeviceManager.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/DeviceManager.png"
+    },
+    {
       "name": "Devin.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Devin.png"
     },
@@ -2278,6 +2386,10 @@
     {
       "name": "Discovery+.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Discovery%2B.png"
+    },
+    {
+      "name": "DiskManagement.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/DiskManagement.png"
     },
     {
       "name": "Disney+(1).png",
@@ -2396,6 +2508,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Dragonfly.png"
     },
     {
+      "name": "DrawIO.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/DrawIO.png"
+    },
+    {
       "name": "DreamMachine.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/DreamMachine.png"
     },
@@ -2478,6 +2594,10 @@
     {
       "name": "EchoNetwork.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/EchoNetwork.png"
+    },
+    {
+      "name": "Eclipse.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Eclipse.png"
     },
     {
       "name": "EclipseMosquitto.png",
@@ -2696,6 +2816,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Evernote.png"
     },
     {
+      "name": "Everything.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Everything.png"
+    },
+    {
       "name": "Evoxt.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Evoxt.png"
     },
@@ -2706,6 +2830,10 @@
     {
       "name": "Excalidraw.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Excalidraw.png"
+    },
+    {
+      "name": "Excel.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Excel.png"
     },
     {
       "name": "Expedia.png",
@@ -2856,6 +2984,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Figma.png"
     },
     {
+      "name": "FileExplorer.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/FileExplorer.png"
+    },
+    {
       "name": "Filen.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Filen.png"
     },
@@ -2918,6 +3050,10 @@
     {
       "name": "Fitbit.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Fitbit.png"
+    },
+    {
+      "name": "Flameshot.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Flameshot.png"
     },
     {
       "name": "Flamingo.png",
@@ -3244,6 +3380,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Git.png"
     },
     {
+      "name": "GitBash.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/GitBash.png"
+    },
+    {
       "name": "GitBook.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/GitBook.png"
     },
@@ -3352,6 +3492,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/GOG.png"
     },
     {
+      "name": "GoLand.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/GoLand.png"
+    },
+    {
       "name": "GoMami.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/GoMami.png"
     },
@@ -3446,6 +3590,10 @@
     {
       "name": "Grafana.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Grafana.png"
+    },
+    {
+      "name": "Grammarly.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Grammarly.png"
     },
     {
       "name": "GrapheneOS.png",
@@ -3576,6 +3724,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Haiper.png"
     },
     {
+      "name": "HandBrake.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/HandBrake.png"
+    },
+    {
       "name": "HappyHorse.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/HappyHorse.png"
     },
@@ -3678,6 +3830,10 @@
     {
       "name": "Hema.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Hema.png"
+    },
+    {
+      "name": "Heptabase.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Heptabase.png"
     },
     {
       "name": "HERE.png",
@@ -3884,6 +4040,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/HyperCeiler.png"
     },
     {
+      "name": "HyperV.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/HyperV.png"
+    },
+    {
       "name": "HyperX.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/HyperX.png"
     },
@@ -3948,6 +4108,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Ikuuu.png"
     },
     {
+      "name": "Illustrator.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Illustrator.png"
+    },
+    {
       "name": "IMDb.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/IMDb.png"
     },
@@ -3970,6 +4134,10 @@
     {
       "name": "Inceptron.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Inceptron.png"
+    },
+    {
+      "name": "InDesign.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/InDesign.png"
     },
     {
       "name": "IndieHackers.png",
@@ -4182,6 +4350,10 @@
     {
       "name": "Jina.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Jina.png"
+    },
+    {
+      "name": "Jira.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Jira.png"
     },
     {
       "name": "JiSuJiChang.png",
@@ -4556,6 +4728,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/LastPass.png"
     },
     {
+      "name": "LaTeX.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/LaTeX.png"
+    },
+    {
       "name": "LatteCloud.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/LatteCloud.png"
     },
@@ -4624,6 +4800,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Liberapay.png"
     },
     {
+      "name": "LibreOffice.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/LibreOffice.png"
+    },
+    {
       "name": "LibreWolf.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/LibreWolf.png"
     },
@@ -4634,6 +4814,10 @@
     {
       "name": "Lightricks.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Lightricks.png"
+    },
+    {
+      "name": "Lightroom.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Lightroom.png"
     },
     {
       "name": "Line.png",
@@ -4736,12 +4920,20 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/LobeHub.png"
     },
     {
+      "name": "LocalSend.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/LocalSend.png"
+    },
+    {
       "name": "Lock.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Lock.png"
     },
     {
       "name": "Locust.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Locust.png"
+    },
+    {
+      "name": "Logitech.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Logitech.png"
     },
     {
       "name": "Logseq.png",
@@ -5040,6 +5232,14 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Microsoft.png"
     },
     {
+      "name": "MicrosoftStore.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/MicrosoftStore.png"
+    },
+    {
+      "name": "MicrosoftTeams.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/MicrosoftTeams.png"
+    },
+    {
       "name": "Midjourney.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Midjourney.png"
     },
@@ -5072,6 +5272,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/MiMengYun.png"
     },
     {
+      "name": "Minecraft.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Minecraft.png"
+    },
+    {
       "name": "Miniflux.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Miniflux.png"
     },
@@ -5082,6 +5286,10 @@
     {
       "name": "MinIO.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/MinIO.png"
+    },
+    {
+      "name": "Miro.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Miro.png"
     },
     {
       "name": "Misaka.io.png",
@@ -5178,6 +5386,10 @@
     {
       "name": "Moon.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Moon.png"
+    },
+    {
+      "name": "Moonlight.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Moonlight.png"
     },
     {
       "name": "MoonshotAI.png",
@@ -5400,6 +5612,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Netlify.png"
     },
     {
+      "name": "Network.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Network.png"
+    },
+    {
       "name": "NewAPI.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/NewAPI.png"
     },
@@ -5580,6 +5796,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/NotebookLM.png"
     },
     {
+      "name": "Notepad.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Notepad.png"
+    },
+    {
       "name": "NotepadPlusPlus.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/NotepadPlusPlus.png"
     },
@@ -5728,6 +5948,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/OneDrive.png"
     },
     {
+      "name": "OneNote.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/OneNote.png"
+    },
+    {
       "name": "OnePanel.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/OnePanel.png"
     },
@@ -5750,6 +5974,10 @@
     {
       "name": "OnlyFans.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/OnlyFans.png"
+    },
+    {
+      "name": "OnlyOffice.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/OnlyOffice.png"
     },
     {
       "name": "ONNX.png",
@@ -5864,6 +6092,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Opera.png"
     },
     {
+      "name": "OperaGX.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/OperaGX.png"
+    },
+    {
       "name": "OPNsense.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/OPNsense.png"
     },
@@ -5900,6 +6132,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/OuONetwork.png"
     },
     {
+      "name": "Outlook.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Outlook.png"
+    },
+    {
       "name": "OVHcloud.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/OVHcloud.png"
     },
@@ -5934,6 +6170,10 @@
     {
       "name": "PagerDuty.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/PagerDuty.png"
+    },
+    {
+      "name": "Paint.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Paint.png"
     },
     {
       "name": "PaLM.png",
@@ -6104,8 +6344,20 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Photopea.png"
     },
     {
+      "name": "Photos.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Photos.png"
+    },
+    {
+      "name": "Photoshop.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Photoshop.png"
+    },
+    {
       "name": "PHP.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/PHP.png"
+    },
+    {
+      "name": "PhpStorm.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/PhpStorm.png"
     },
     {
       "name": "Pi.png",
@@ -6312,6 +6564,18 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Postman.png"
     },
     {
+      "name": "PowerPoint.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/PowerPoint.png"
+    },
+    {
+      "name": "PowerShell.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/PowerShell.png"
+    },
+    {
+      "name": "PowerToys.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/PowerToys.png"
+    },
+    {
       "name": "PPIO.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/PPIO.png"
     },
@@ -6322,6 +6586,10 @@
     {
       "name": "PQS.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/PQS.png"
+    },
+    {
+      "name": "PremierePro.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/PremierePro.png"
     },
     {
       "name": "Prettier.png",
@@ -6344,6 +6612,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Prisma.png"
     },
     {
+      "name": "PrismLauncher.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/PrismLauncher.png"
+    },
+    {
       "name": "ProcessOn.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/ProcessOn.png"
     },
@@ -6362,6 +6634,14 @@
     {
       "name": "ProtonMail.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/ProtonMail.png"
+    },
+    {
+      "name": "ProtonPass.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/ProtonPass.png"
+    },
+    {
+      "name": "ProtonVPN.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/ProtonVPN.png"
     },
     {
       "name": "Proxmox.png",
@@ -6394,6 +6674,10 @@
     {
       "name": "Puppeteer.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Puppeteer.png"
+    },
+    {
+      "name": "PuTTY.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/PuTTY.png"
     },
     {
       "name": "Puzzle.png",
@@ -6596,6 +6880,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Ray.png"
     },
     {
+      "name": "Raycast.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Raycast.png"
+    },
+    {
       "name": "Razer.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Razer.png"
     },
@@ -6620,6 +6908,14 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Recraft.png"
     },
     {
+      "name": "RecycleBin.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/RecycleBin.png"
+    },
+    {
+      "name": "RecycleBinFull.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/RecycleBinFull.png"
+    },
+    {
       "name": "Reddit(1).png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Reddit%281%29.png"
     },
@@ -6636,8 +6932,16 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Redis.png"
     },
     {
+      "name": "RedisInsight.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/RedisInsight.png"
+    },
+    {
       "name": "Reflection.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Reflection.png"
+    },
+    {
+      "name": "Regedit.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Regedit.png"
     },
     {
       "name": "Reject.png",
@@ -6698,6 +7002,10 @@
     {
       "name": "RFCHost.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/RFCHost.png"
+    },
+    {
+      "name": "Rider.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Rider.png"
     },
     {
       "name": "Ring.png",
@@ -6814,6 +7122,10 @@
     {
       "name": "Rust.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Rust.png"
+    },
+    {
+      "name": "RustDesk.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/RustDesk.png"
     },
     {
       "name": "Rwkv.png",
@@ -6968,6 +7280,14 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/ShanghaiMetro.png"
     },
     {
+      "name": "SharePoint.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/SharePoint.png"
+    },
+    {
+      "name": "ShareX.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/ShareX.png"
+    },
+    {
       "name": "Shazam.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Shazam.png"
     },
@@ -7094,6 +7414,10 @@
     {
       "name": "Snapcraft.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Snapcraft.png"
+    },
+    {
+      "name": "SnippingTool.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/SnippingTool.png"
     },
     {
       "name": "Snort.png",
@@ -7380,6 +7704,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/StreamingSE.png"
     },
     {
+      "name": "Streamlabs.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Streamlabs.png"
+    },
+    {
       "name": "StreamLake.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/StreamLake.png"
     },
@@ -7430,6 +7758,10 @@
     {
       "name": "Suno.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Suno.png"
+    },
+    {
+      "name": "Sunshine.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Sunshine.png"
     },
     {
       "name": "Supabase.png",
@@ -7492,6 +7824,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Tabbit.png"
     },
     {
+      "name": "Tabby.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Tabby.png"
+    },
+    {
       "name": "TAG.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/TAG.png"
     },
@@ -7542,6 +7878,10 @@
     {
       "name": "Targon.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Targon.png"
+    },
+    {
+      "name": "TaskManager.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/TaskManager.png"
     },
     {
       "name": "Tasmota.png",
@@ -7616,6 +7956,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/TensorFlow.png"
     },
     {
+      "name": "Termius.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Termius.png"
+    },
+    {
       "name": "Terraform.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Terraform.png"
     },
@@ -7660,12 +8004,20 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/ThirtySecondsOfCode.png"
     },
     {
+      "name": "ThisPC.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/ThisPC.png"
+    },
+    {
       "name": "Threads.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Threads.png"
     },
     {
       "name": "Threema.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Threema.png"
+    },
+    {
+      "name": "Thunderbird.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Thunderbird.png"
     },
     {
       "name": "Tiangong.png",
@@ -7780,6 +8132,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Tor.png"
     },
     {
+      "name": "TorBrowser.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/TorBrowser.png"
+    },
+    {
       "name": "Toutiao.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Toutiao.png"
     },
@@ -7826,6 +8182,10 @@
     {
       "name": "TravisCI.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/TravisCI.png"
+    },
+    {
+      "name": "TreeSize.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/TreeSize.png"
     },
     {
       "name": "Trello.png",
@@ -7922,6 +8282,14 @@
     {
       "name": "TYPO3.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/TYPO3.png"
+    },
+    {
+      "name": "Typora.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Typora.png"
+    },
+    {
+      "name": "Typst.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Typst.png"
     },
     {
       "name": "UA.png",
@@ -8152,12 +8520,24 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/VIP.png"
     },
     {
+      "name": "VirtualBox.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/VirtualBox.png"
+    },
+    {
       "name": "VirusTotal.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/VirusTotal.png"
     },
     {
       "name": "Visa.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Visa.png"
+    },
+    {
+      "name": "Visio.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Visio.png"
+    },
+    {
+      "name": "VisualStudio.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/VisualStudio.png"
     },
     {
       "name": "Vite.png",
@@ -8236,6 +8616,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/VRChat.png"
     },
     {
+      "name": "VSCode.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/VSCode.png"
+    },
+    {
       "name": "VueDotJs.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/VueDotJs.png"
     },
@@ -8264,6 +8648,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Wafer.png"
     },
     {
+      "name": "WakaTime.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/WakaTime.png"
+    },
+    {
       "name": "WanDaYun.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/WanDaYun.png"
     },
@@ -8286,6 +8674,10 @@
     {
       "name": "Wasabi.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Wasabi.png"
+    },
+    {
+      "name": "Waterfox.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Waterfox.png"
     },
     {
       "name": "WaveNebula.png",
@@ -8424,6 +8816,14 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Windows11.png"
     },
     {
+      "name": "WindowsSecurity.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/WindowsSecurity.png"
+    },
+    {
+      "name": "WindowsTerminal.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/WindowsTerminal.png"
+    },
+    {
       "name": "Windsurf.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Windsurf.png"
     },
@@ -8454,6 +8854,10 @@
     {
       "name": "Wix.png",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Wix.png"
+    },
+    {
+      "name": "Word.png",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/png/common/Word.png"
     },
     {
       "name": "WordPress.png",

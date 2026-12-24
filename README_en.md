@@ -2,7 +2,7 @@
 
 [English](README_en.md) · [简体中文](README.md)
 
-A Qure-style SVG icon pack containing **3,055 SVGs**: **2,242 common icons**, **271 rectangular flags**, **271 square flags**, and **271 circular flags**, standardized to a **144 × 144** canvas with G2 continuous-curvature Bézier rounded corners throughout. The same set is also available as **3,055 PNGs at 288 × 288**, rasterized directly from the SVGs.
+A Qure-style SVG icon pack containing **3,156 SVGs**: **2,343 common icons**, **271 rectangular flags**, **271 square flags**, and **271 circular flags**, standardized to a **144 × 144** canvas with G2 continuous-curvature Bézier rounded corners throughout. The same set is also available as **3,156 PNGs at 288 × 288**, rasterized directly from the SVGs.
 
 **[Open the Icon Preview Site →](https://aaandkk.github.io/qure/)**
 
@@ -14,7 +14,7 @@ Search, preview, download, and copy icon links on the preview site.
 
 <img src="https://avatars.githubusercontent.com/u/149130188?v=4" width="60" height="60" alt="aaANDkk's GitHub Avatar" style="border-radius: 80%;">
 
-**Qure-Style-SVG** · 3,055 icons · Author: [aaANDkk](https://github.com/aaANDkk)
+**Qure-Style-SVG** · 3,156 icons · Author: [aaANDkk](https://github.com/aaANDkk)
 
 Copy one of the subscription links below and add it to apps or tools that support JSON icon collections:
 
@@ -35,7 +35,7 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 
 **ICO edition (Windows common icon pack)**
 
-- [Download `Qure-Style-ICO-common.zip` from Releases](https://github.com/aaANDkk/Qure_Style_SVG/releases/latest/download/Qure-Style-ICO-common.zip) (2,239 common icons, no flags, multi-size `16–256` RGBA, ~64 MB · [all releases](https://github.com/aaANDkk/Qure_Style_SVG/releases))
+- [Download `Qure-Style-ICO-common.zip` from Releases](https://github.com/aaANDkk/Qure_Style_SVG/releases/latest/download/Qure-Style-ICO-common.zip) (2,343 common icons, no flags, multi-size `16–256` RGBA, ~67 MB · [all releases](https://github.com/aaANDkk/Qure_Style_SVG/releases))
 - Works for Windows shortcuts/folders, Web/Electron `favicon.ico`, etc.; use `.icns` on macOS and `icon/svg/` or `icon/png/` on Linux.
 
 ---
@@ -47,6 +47,12 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 Network utilities, system tools, AI, streaming, social platforms, and everyday services. Browse the full collection on the [preview site](https://aaandkk.github.io/qure/).
 
 [![60 selected Qure-style common SVG icons](docs/assets/common-preview.svg)](https://aaandkk.github.io/qure/)
+
+### Windows System & Apps · 30 Selected Icons
+
+This PC, Recycle Bin, File Explorer, Control Panel, Network, terminals, Office, and desktop apps. Browse the full collection on the [preview site](https://aaandkk.github.io/qure/).
+
+[![30 selected Qure-style Windows SVG icons](docs/assets/windows-preview.svg)](https://aaandkk.github.io/qure/)
 
 ### Regional Flags · 30 Selected Regions
 

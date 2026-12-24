@@ -28,6 +28,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/7Jia.svg"
     },
     {
+      "name": "7Zip.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/7Zip.svg"
+    },
+    {
       "name": "98k.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/98k.svg"
     },
@@ -46,6 +50,14 @@
     {
       "name": "AbemaTV.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/AbemaTV.svg"
+    },
+    {
+      "name": "AbletonLive.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/AbletonLive.svg"
+    },
+    {
+      "name": "Access.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Access.svg"
     },
     {
       "name": "AccuWeather.svg",
@@ -96,6 +108,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Adobe.svg"
     },
     {
+      "name": "AdobeAcrobat.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/AdobeAcrobat.svg"
+    },
+    {
       "name": "AdobeFirefly.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/AdobeFirefly.svg"
     },
@@ -124,12 +140,28 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Affine.svg"
     },
     {
+      "name": "Affinity.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Affinity.svg"
+    },
+    {
+      "name": "AffinityDesigner.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/AffinityDesigner.svg"
+    },
+    {
+      "name": "AffinityPhoto.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/AffinityPhoto.svg"
+    },
+    {
       "name": "AfreecaTV.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/AfreecaTV.svg"
     },
     {
       "name": "AfricaMap.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/AfricaMap.svg"
+    },
+    {
+      "name": "AfterEffects.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/AfterEffects.svg"
     },
     {
       "name": "AGA.svg",
@@ -380,6 +412,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/AnkerMake.svg"
     },
     {
+      "name": "Anki.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Anki.svg"
+    },
+    {
       "name": "Ansible.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Ansible.svg"
     },
@@ -414,6 +450,10 @@
     {
       "name": "Anycubic.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Anycubic.svg"
+    },
+    {
+      "name": "AnyDesk.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/AnyDesk.svg"
     },
     {
       "name": "Anyscale.svg",
@@ -600,6 +640,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Arbitrum.svg"
     },
     {
+      "name": "Arc.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Arc.svg"
+    },
+    {
       "name": "Arcee.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Arcee.svg"
     },
@@ -638,6 +682,10 @@
     {
       "name": "ArgoCD.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ArgoCD.svg"
+    },
+    {
+      "name": "Aria2.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Aria2.svg"
     },
     {
       "name": "Arisaka.svg",
@@ -736,6 +784,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/AudioTechnica.svg"
     },
     {
+      "name": "Audition.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Audition.svg"
+    },
+    {
       "name": "Auth0.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Auth0.svg"
     },
@@ -756,12 +808,20 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Auto.svg"
     },
     {
+      "name": "AutoCAD.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/AutoCAD.svg"
+    },
+    {
       "name": "Autodesk.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Autodesk.svg"
     },
     {
       "name": "Autohome.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Autohome.svg"
+    },
+    {
+      "name": "AutoHotkey.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/AutoHotkey.svg"
     },
     {
       "name": "Automatic.svg",
@@ -1308,6 +1368,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/CaiyunWeather.svg"
     },
     {
+      "name": "Calculator.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Calculator.svg"
+    },
+    {
       "name": "Calibre.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Calibre.svg"
     },
@@ -1318,6 +1382,10 @@
     {
       "name": "Canonical.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Canonical.svg"
+    },
+    {
+      "name": "Canva.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Canva.svg"
     },
     {
       "name": "CanvasLMS.svg",
@@ -1370,6 +1438,10 @@
     {
       "name": "CCC.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/CCC.svg"
+    },
+    {
+      "name": "CCleaner.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/CCleaner.svg"
     },
     {
       "name": "CCTV.svg",
@@ -1576,6 +1648,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/CIB.svg"
     },
     {
+      "name": "Cinema4D.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Cinema4D.svg"
+    },
+    {
       "name": "CircleCI.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/CircleCI.svg"
     },
@@ -1648,8 +1724,16 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Cline.svg"
     },
     {
+      "name": "CLion.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/CLion.svg"
+    },
+    {
       "name": "Clipdrop.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Clipdrop.svg"
+    },
+    {
+      "name": "Clock.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Clock.svg"
     },
     {
       "name": "Clockify.svg",
@@ -1714,6 +1798,10 @@
     {
       "name": "Clubhouse.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Clubhouse.svg"
+    },
+    {
+      "name": "CMake.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/CMake.svg"
     },
     {
       "name": "CMB.svg",
@@ -1856,6 +1944,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/CommandCode.svg"
     },
     {
+      "name": "CommandPrompt.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/CommandPrompt.svg"
+    },
+    {
       "name": "Commerzbank.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Commerzbank.svg"
     },
@@ -1886,6 +1978,10 @@
     {
       "name": "Contentful.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Contentful.svg"
+    },
+    {
+      "name": "ControlPanel.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ControlPanel.svg"
     },
     {
       "name": "Coolapk.svg",
@@ -2092,6 +2188,14 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Datadog.svg"
     },
     {
+      "name": "DataGrip.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/DataGrip.svg"
+    },
+    {
+      "name": "DaVinciResolve.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/DaVinciResolve.svg"
+    },
+    {
       "name": "DazhongDianping.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/DazhongDianping.svg"
     },
@@ -2224,6 +2328,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/DeviantArt.svg"
     },
     {
+      "name": "DeviceManager.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/DeviceManager.svg"
+    },
+    {
       "name": "Devin.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Devin.svg"
     },
@@ -2278,6 +2386,10 @@
     {
       "name": "Discovery+.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Discovery%2B.svg"
+    },
+    {
+      "name": "DiskManagement.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/DiskManagement.svg"
     },
     {
       "name": "Disney+(1).svg",
@@ -2396,6 +2508,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Dragonfly.svg"
     },
     {
+      "name": "DrawIO.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/DrawIO.svg"
+    },
+    {
       "name": "DreamMachine.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/DreamMachine.svg"
     },
@@ -2478,6 +2594,10 @@
     {
       "name": "EchoNetwork.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/EchoNetwork.svg"
+    },
+    {
+      "name": "Eclipse.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Eclipse.svg"
     },
     {
       "name": "EclipseMosquitto.svg",
@@ -2696,6 +2816,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Evernote.svg"
     },
     {
+      "name": "Everything.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Everything.svg"
+    },
+    {
       "name": "Evoxt.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Evoxt.svg"
     },
@@ -2706,6 +2830,10 @@
     {
       "name": "Excalidraw.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Excalidraw.svg"
+    },
+    {
+      "name": "Excel.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Excel.svg"
     },
     {
       "name": "Expedia.svg",
@@ -2856,6 +2984,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Figma.svg"
     },
     {
+      "name": "FileExplorer.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/FileExplorer.svg"
+    },
+    {
       "name": "Filen.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Filen.svg"
     },
@@ -2918,6 +3050,10 @@
     {
       "name": "Fitbit.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Fitbit.svg"
+    },
+    {
+      "name": "Flameshot.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Flameshot.svg"
     },
     {
       "name": "Flamingo.svg",
@@ -3244,6 +3380,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Git.svg"
     },
     {
+      "name": "GitBash.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/GitBash.svg"
+    },
+    {
       "name": "GitBook.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/GitBook.svg"
     },
@@ -3352,6 +3492,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/GOG.svg"
     },
     {
+      "name": "GoLand.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/GoLand.svg"
+    },
+    {
       "name": "GoMami.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/GoMami.svg"
     },
@@ -3446,6 +3590,10 @@
     {
       "name": "Grafana.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Grafana.svg"
+    },
+    {
+      "name": "Grammarly.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Grammarly.svg"
     },
     {
       "name": "GrapheneOS.svg",
@@ -3576,6 +3724,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Haiper.svg"
     },
     {
+      "name": "HandBrake.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/HandBrake.svg"
+    },
+    {
       "name": "HappyHorse.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/HappyHorse.svg"
     },
@@ -3678,6 +3830,10 @@
     {
       "name": "Hema.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Hema.svg"
+    },
+    {
+      "name": "Heptabase.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Heptabase.svg"
     },
     {
       "name": "HERE.svg",
@@ -3884,6 +4040,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/HyperCeiler.svg"
     },
     {
+      "name": "HyperV.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/HyperV.svg"
+    },
+    {
       "name": "HyperX.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/HyperX.svg"
     },
@@ -3948,6 +4108,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Ikuuu.svg"
     },
     {
+      "name": "Illustrator.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Illustrator.svg"
+    },
+    {
       "name": "IMDb.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/IMDb.svg"
     },
@@ -3970,6 +4134,10 @@
     {
       "name": "Inceptron.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Inceptron.svg"
+    },
+    {
+      "name": "InDesign.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/InDesign.svg"
     },
     {
       "name": "IndieHackers.svg",
@@ -4182,6 +4350,10 @@
     {
       "name": "Jina.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Jina.svg"
+    },
+    {
+      "name": "Jira.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Jira.svg"
     },
     {
       "name": "JiSuJiChang.svg",
@@ -4556,6 +4728,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/LastPass.svg"
     },
     {
+      "name": "LaTeX.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/LaTeX.svg"
+    },
+    {
       "name": "LatteCloud.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/LatteCloud.svg"
     },
@@ -4624,6 +4800,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Liberapay.svg"
     },
     {
+      "name": "LibreOffice.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/LibreOffice.svg"
+    },
+    {
       "name": "LibreWolf.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/LibreWolf.svg"
     },
@@ -4634,6 +4814,10 @@
     {
       "name": "Lightricks.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Lightricks.svg"
+    },
+    {
+      "name": "Lightroom.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Lightroom.svg"
     },
     {
       "name": "Line.svg",
@@ -4736,12 +4920,20 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/LobeHub.svg"
     },
     {
+      "name": "LocalSend.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/LocalSend.svg"
+    },
+    {
       "name": "Lock.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Lock.svg"
     },
     {
       "name": "Locust.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Locust.svg"
+    },
+    {
+      "name": "Logitech.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Logitech.svg"
     },
     {
       "name": "Logseq.svg",
@@ -5040,6 +5232,14 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Microsoft.svg"
     },
     {
+      "name": "MicrosoftStore.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/MicrosoftStore.svg"
+    },
+    {
+      "name": "MicrosoftTeams.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/MicrosoftTeams.svg"
+    },
+    {
       "name": "Midjourney.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Midjourney.svg"
     },
@@ -5072,6 +5272,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/MiMengYun.svg"
     },
     {
+      "name": "Minecraft.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Minecraft.svg"
+    },
+    {
       "name": "Miniflux.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Miniflux.svg"
     },
@@ -5082,6 +5286,10 @@
     {
       "name": "MinIO.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/MinIO.svg"
+    },
+    {
+      "name": "Miro.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Miro.svg"
     },
     {
       "name": "Misaka.io.svg",
@@ -5178,6 +5386,10 @@
     {
       "name": "Moon.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Moon.svg"
+    },
+    {
+      "name": "Moonlight.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Moonlight.svg"
     },
     {
       "name": "MoonshotAI.svg",
@@ -5400,6 +5612,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Netlify.svg"
     },
     {
+      "name": "Network.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Network.svg"
+    },
+    {
       "name": "NewAPI.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/NewAPI.svg"
     },
@@ -5580,6 +5796,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/NotebookLM.svg"
     },
     {
+      "name": "Notepad.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Notepad.svg"
+    },
+    {
       "name": "NotepadPlusPlus.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/NotepadPlusPlus.svg"
     },
@@ -5728,6 +5948,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/OneDrive.svg"
     },
     {
+      "name": "OneNote.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/OneNote.svg"
+    },
+    {
       "name": "OnePanel.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/OnePanel.svg"
     },
@@ -5750,6 +5974,10 @@
     {
       "name": "OnlyFans.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/OnlyFans.svg"
+    },
+    {
+      "name": "OnlyOffice.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/OnlyOffice.svg"
     },
     {
       "name": "ONNX.svg",
@@ -5864,6 +6092,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Opera.svg"
     },
     {
+      "name": "OperaGX.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/OperaGX.svg"
+    },
+    {
       "name": "OPNsense.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/OPNsense.svg"
     },
@@ -5900,6 +6132,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/OuONetwork.svg"
     },
     {
+      "name": "Outlook.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Outlook.svg"
+    },
+    {
       "name": "OVHcloud.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/OVHcloud.svg"
     },
@@ -5934,6 +6170,10 @@
     {
       "name": "PagerDuty.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/PagerDuty.svg"
+    },
+    {
+      "name": "Paint.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Paint.svg"
     },
     {
       "name": "PaLM.svg",
@@ -6104,8 +6344,20 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Photopea.svg"
     },
     {
+      "name": "Photos.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Photos.svg"
+    },
+    {
+      "name": "Photoshop.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Photoshop.svg"
+    },
+    {
       "name": "PHP.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/PHP.svg"
+    },
+    {
+      "name": "PhpStorm.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/PhpStorm.svg"
     },
     {
       "name": "Pi.svg",
@@ -6312,6 +6564,18 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Postman.svg"
     },
     {
+      "name": "PowerPoint.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/PowerPoint.svg"
+    },
+    {
+      "name": "PowerShell.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/PowerShell.svg"
+    },
+    {
+      "name": "PowerToys.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/PowerToys.svg"
+    },
+    {
       "name": "PPIO.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/PPIO.svg"
     },
@@ -6322,6 +6586,10 @@
     {
       "name": "PQS.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/PQS.svg"
+    },
+    {
+      "name": "PremierePro.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/PremierePro.svg"
     },
     {
       "name": "Prettier.svg",
@@ -6344,6 +6612,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Prisma.svg"
     },
     {
+      "name": "PrismLauncher.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/PrismLauncher.svg"
+    },
+    {
       "name": "ProcessOn.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ProcessOn.svg"
     },
@@ -6362,6 +6634,14 @@
     {
       "name": "ProtonMail.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ProtonMail.svg"
+    },
+    {
+      "name": "ProtonPass.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ProtonPass.svg"
+    },
+    {
+      "name": "ProtonVPN.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ProtonVPN.svg"
     },
     {
       "name": "Proxmox.svg",
@@ -6394,6 +6674,10 @@
     {
       "name": "Puppeteer.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Puppeteer.svg"
+    },
+    {
+      "name": "PuTTY.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/PuTTY.svg"
     },
     {
       "name": "Puzzle.svg",
@@ -6596,6 +6880,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Ray.svg"
     },
     {
+      "name": "Raycast.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Raycast.svg"
+    },
+    {
       "name": "Razer.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Razer.svg"
     },
@@ -6620,6 +6908,14 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Recraft.svg"
     },
     {
+      "name": "RecycleBin.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/RecycleBin.svg"
+    },
+    {
+      "name": "RecycleBinFull.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/RecycleBinFull.svg"
+    },
+    {
       "name": "Reddit(1).svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Reddit%281%29.svg"
     },
@@ -6636,8 +6932,16 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Redis.svg"
     },
     {
+      "name": "RedisInsight.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/RedisInsight.svg"
+    },
+    {
       "name": "Reflection.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Reflection.svg"
+    },
+    {
+      "name": "Regedit.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Regedit.svg"
     },
     {
       "name": "Reject.svg",
@@ -6698,6 +7002,10 @@
     {
       "name": "RFCHost.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/RFCHost.svg"
+    },
+    {
+      "name": "Rider.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Rider.svg"
     },
     {
       "name": "Ring.svg",
@@ -6814,6 +7122,10 @@
     {
       "name": "Rust.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Rust.svg"
+    },
+    {
+      "name": "RustDesk.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/RustDesk.svg"
     },
     {
       "name": "Rwkv.svg",
@@ -6968,6 +7280,14 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ShanghaiMetro.svg"
     },
     {
+      "name": "SharePoint.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/SharePoint.svg"
+    },
+    {
+      "name": "ShareX.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ShareX.svg"
+    },
+    {
       "name": "Shazam.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Shazam.svg"
     },
@@ -7094,6 +7414,10 @@
     {
       "name": "Snapcraft.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Snapcraft.svg"
+    },
+    {
+      "name": "SnippingTool.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/SnippingTool.svg"
     },
     {
       "name": "Snort.svg",
@@ -7380,6 +7704,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/StreamingSE.svg"
     },
     {
+      "name": "Streamlabs.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Streamlabs.svg"
+    },
+    {
       "name": "StreamLake.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/StreamLake.svg"
     },
@@ -7430,6 +7758,10 @@
     {
       "name": "Suno.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Suno.svg"
+    },
+    {
+      "name": "Sunshine.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Sunshine.svg"
     },
     {
       "name": "Supabase.svg",
@@ -7492,6 +7824,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Tabbit.svg"
     },
     {
+      "name": "Tabby.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Tabby.svg"
+    },
+    {
       "name": "TAG.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/TAG.svg"
     },
@@ -7542,6 +7878,10 @@
     {
       "name": "Targon.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Targon.svg"
+    },
+    {
+      "name": "TaskManager.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/TaskManager.svg"
     },
     {
       "name": "Tasmota.svg",
@@ -7616,6 +7956,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/TensorFlow.svg"
     },
     {
+      "name": "Termius.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Termius.svg"
+    },
+    {
       "name": "Terraform.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Terraform.svg"
     },
@@ -7660,12 +8004,20 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ThirtySecondsOfCode.svg"
     },
     {
+      "name": "ThisPC.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ThisPC.svg"
+    },
+    {
       "name": "Threads.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Threads.svg"
     },
     {
       "name": "Threema.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Threema.svg"
+    },
+    {
+      "name": "Thunderbird.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Thunderbird.svg"
     },
     {
       "name": "Tiangong.svg",
@@ -7780,6 +8132,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Tor.svg"
     },
     {
+      "name": "TorBrowser.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/TorBrowser.svg"
+    },
+    {
       "name": "Toutiao.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Toutiao.svg"
     },
@@ -7826,6 +8182,10 @@
     {
       "name": "TravisCI.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/TravisCI.svg"
+    },
+    {
+      "name": "TreeSize.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/TreeSize.svg"
     },
     {
       "name": "Trello.svg",
@@ -7922,6 +8282,14 @@
     {
       "name": "TYPO3.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/TYPO3.svg"
+    },
+    {
+      "name": "Typora.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Typora.svg"
+    },
+    {
+      "name": "Typst.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Typst.svg"
     },
     {
       "name": "UA.svg",
@@ -8152,12 +8520,24 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/VIP.svg"
     },
     {
+      "name": "VirtualBox.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/VirtualBox.svg"
+    },
+    {
       "name": "VirusTotal.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/VirusTotal.svg"
     },
     {
       "name": "Visa.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Visa.svg"
+    },
+    {
+      "name": "Visio.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Visio.svg"
+    },
+    {
+      "name": "VisualStudio.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/VisualStudio.svg"
     },
     {
       "name": "Vite.svg",
@@ -8236,6 +8616,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/VRChat.svg"
     },
     {
+      "name": "VSCode.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/VSCode.svg"
+    },
+    {
       "name": "VueDotJs.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/VueDotJs.svg"
     },
@@ -8264,6 +8648,10 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Wafer.svg"
     },
     {
+      "name": "WakaTime.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/WakaTime.svg"
+    },
+    {
       "name": "WanDaYun.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/WanDaYun.svg"
     },
@@ -8286,6 +8674,10 @@
     {
       "name": "Wasabi.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Wasabi.svg"
+    },
+    {
+      "name": "Waterfox.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Waterfox.svg"
     },
     {
       "name": "WaveNebula.svg",
@@ -8424,6 +8816,14 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Windows11.svg"
     },
     {
+      "name": "WindowsSecurity.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/WindowsSecurity.svg"
+    },
+    {
+      "name": "WindowsTerminal.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/WindowsTerminal.svg"
+    },
+    {
       "name": "Windsurf.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Windsurf.svg"
     },
@@ -8454,6 +8854,10 @@
     {
       "name": "Wix.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Wix.svg"
+    },
+    {
+      "name": "Word.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/Word.svg"
     },
     {
       "name": "WordPress.svg",

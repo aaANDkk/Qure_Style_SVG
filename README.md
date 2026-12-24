@@ -2,7 +2,7 @@
 
 [English](README_en.md) · [简体中文](README.md)
 
-Qure 风格的 SVG 图标集，包含 **3055 个 SVG**：**2242 个通用图标**、**271 个矩形旗帜**、**271 个方形旗帜**、**271 个圆形旗帜**，统一为 **144 × 144** 画布，全库圆角均采用 G2 连续曲率贝塞尔曲线绘制。另附同款 **3055 张 288 × 288 PNG**，由 SVG 直接导出。
+Qure 风格的 SVG 图标集，包含 **3156 个 SVG**：**2343 个通用图标**、**271 个矩形旗帜**、**271 个方形旗帜**、**271 个圆形旗帜**，统一为 **144 × 144** 画布，全库圆角均采用 G2 连续曲率贝塞尔曲线绘制。另附同款 **3156 张 288 × 288 PNG**，由 SVG 直接导出。
 
 **[前往图标预览站 →](https://aaandkk.github.io/qure/)**
 
@@ -14,7 +14,7 @@ Qure 风格的 SVG 图标集，包含 **3055 个 SVG**：**2242 个通用图标*
 
 <img src="https://avatars.githubusercontent.com/u/149130188?v=4" width="60" height="60" alt="aaANDkk 的 GitHub 头像" style="border-radius: 80%;">
 
-**Qure-Style-SVG** · 3055 个图标 · 作者：[aaANDkk](https://github.com/aaANDkk)
+**Qure-Style-SVG** · 3156 个图标 · 作者：[aaANDkk](https://github.com/aaANDkk)
 
 复制下方订阅链接，添加到支持 JSON 图标集的应用或工具中：
 
@@ -35,7 +35,7 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 
 **ICO 版（Windows 通用图标包）**
 
-- [前往 Releases 下载 `Qure-Style-ICO-common.zip`](https://github.com/aaANDkk/Qure_Style_SVG/releases/latest/download/Qure-Style-ICO-common.zip)（2239 枚通用图标、不含旗帜，`16–256` 七尺寸 RGBA，约 64 MB · [全部版本](https://github.com/aaANDkk/Qure_Style_SVG/releases)）
+- [前往 Releases 下载 `Qure-Style-ICO-common.zip`](https://github.com/aaANDkk/Qure_Style_SVG/releases/latest/download/Qure-Style-ICO-common.zip)（2343 枚通用图标、不含旗帜，`16–256` 七尺寸 RGBA，约 67 MB · [全部版本](https://github.com/aaANDkk/Qure_Style_SVG/releases)）
 - 适用于 Windows 快捷方式/文件夹、Web/Electron `favicon.ico` 等；macOS 建议转 `.icns`，Linux 直接使用 `icon/svg/` 或 `icon/png/`。
 
 ---
@@ -47,6 +47,12 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 涵盖网络工具、系统功能、AI、流媒体、社交平台与常用服务。完整图标请前往[图标预览站](https://aaandkk.github.io/qure/)查看。
 
 [![60 个精选 Qure 风格通用 SVG 图标](docs/assets/common-preview.svg)](https://aaandkk.github.io/qure/)
+
+### Windows 应用与系统 · 精选 30 个
+
+涵盖此电脑、回收站、文件管理器、控制面板、网络、终端、Office 与常用桌面软件预览。完整图标请前往[图标预览站](https://aaandkk.github.io/qure/)查看。
+
+[![30 个精选 Qure 风格 Windows 图标](docs/assets/windows-preview.svg)](https://aaandkk.github.io/qure/)
 
 ### 地区旗帜 · 精选 30 个
 
